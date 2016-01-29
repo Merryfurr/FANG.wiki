@@ -12,6 +12,14 @@ Wasn't that easy!
 To run your program,
 Open up your terminal/cmd and type 
 
-    python fang.py hello.fn 
+Windows:
 
-If you are using 2 version of Phython, do python3 instead of python.
+    fang.exe hello.fn 
+
+Mac:
+
+    fang.app hello.fn
+
+Linux:
+
+    Tem iz srry 4 nu Linux FANG
