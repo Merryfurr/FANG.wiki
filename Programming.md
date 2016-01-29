@@ -11,5 +11,7 @@ Wasn't that easy!
 
 To run your program,
 Open up your terminal/cmd and type 
+
     python fang.py hello.fn 
+
 If you are using 2 version of Phython, do python3 instead of python.
