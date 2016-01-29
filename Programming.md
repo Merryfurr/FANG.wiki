@@ -1,6 +1,7 @@
 Coming soon
 
 Temp:
+
 Make a file called hello.fn, add the code below to it and save it.
 
     displaytext "Hello World!"
