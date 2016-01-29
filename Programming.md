@@ -12,5 +12,7 @@ To run your program,
 Drag and drop your file onto the FANG runtime
 
 Windows: FANG.exe
+
 Mac: FANG.app
+
 Linux: Soon
