@@ -10,10 +10,4 @@ You just created a Hello World program!
 Wasn't that easy!
 
 To run your program,
-Drag and drop your file onto the FANG runtime
-
-Windows: FANG.exe
-
-Mac: FANG.app
-
-Linux: Soon
+Open up your terminal/cmd and type python fang.py hello.fn If you are using 2 version of Phython, do python3 instead of python.
