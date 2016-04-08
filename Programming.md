@@ -22,4 +22,4 @@ Mac:
 
 Linux:
 
-    Tem iz srry 4 nu Linux FANG
+    fang.py hello.fn
